@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Box — готовое здоровое питание в Ташкенте</title>
+  <meta name="description" content="Fresh Box — готовый рацион на каждый день с рассчитанным КБЖУ. Доставка по Ташкенту. Новогодняя акция: 14 дней питания + 1 день в подарок.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f3d22'/><path d='M8 14h16v9a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2z' fill='%2387d33f'/><path d='M7 11h18v3H7z' fill='%2387d33f'/><path d='M16 10c0-3 2-5 5-5 0 3-2 5-5 5z' fill='%2387d33f'/></svg>">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Fresh Box">
+        <svg class="logo__icon" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 12c0-4.4 3-7.5 7.5-7.5 0 4.4-3 7.5-7.5 7.5z" fill="currentColor"/>
+          <path d="M20 12c0-3-2-5.2-5-5.2 0 3 2 5.2 5 5.2z" fill="currentColor" opacity=".7"/>
+          <rect x="6" y="14" width="28" height="5" rx="1.5" fill="currentColor"/>
+          <path d="M8 21h24v11a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3z" fill="currentColor"/>
+          <rect x="16" y="24" width="8" height="2.4" rx="1.2" fill="#0a1a10"/>
+        </svg>
+        <span class="logo__text">FRESH<br>BOX</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#how">Как это работает</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#menu">Рацион</a>
+        <a href="#promo">Акция</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#contacts" class="btn btn--primary btn--sm header__cta">Заказать</a>
+      <button class="burger" id="burger" aria-label="Открыть меню"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="pill reveal">🎄 Новогодняя акция · <b>14 + 1 день в подарок</b></div>
+          <h1 class="hero__title reveal">
+            Войди в Новый год<br>
+            <span class="accent-chip">в лучшей</span> форме
+          </h1>
+          <p class="hero__text reveal">
+            Пока все ждут 1&nbsp;января, ты можешь начать уже сегодня. Готовый рацион с&nbsp;рассчитанным КБЖУ —
+            без закупок, готовки и подсчёта калорий.
+          </p>
+          <div class="hero__actions reveal">
+            <a href="#calculator" class="btn btn--primary">Рассчитать рацион</a>
+            <a href="#menu" class="btn btn--ghost">Смотреть меню</a>
+          </div>
+          <div class="countdown reveal" aria-label="До Нового года">
+            <span class="countdown__label">До Нового года</span>
+            <div class="countdown__items">
+              <div><b data-cd="d">00</b><span>дней</span></div>
+              <div><b data-cd="h">00</b><span>часов</span></div>
+              <div><b data-cd="m">00</b><span>минут</span></div>
+              <div><b data-cd="s">00</b><span>секунд</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual reveal">
+          <div class="hero__glow"></div>
+          <div class="hero__card">
+            <img src="assets/packaging.jpg" alt="Фирменная упаковка Fresh Box: пакет, термосумка и контейнеры с едой">
+          </div>
+          <div class="float-badge float-badge--top">
+            <span class="float-badge__icon">⚖️</span>
+            <div><b>КБЖУ</b><small>рассчитан на каждый приём</small></div>
+          </div>
+          <div class="float-badge float-badge--bottom">
+            <span class="float-badge__icon">🎁</span>
+            <div><b>+1 день</b><small>при оплате 14 дней</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features">
+      <div class="container features__grid">
+        <div class="feature reveal"><span class="feature__icon">🥗</span><b>Готовый рацион</b><p>на каждый день — 5 приёмов пищи</p></div>
+        <div class="feature reveal"><span class="feature__icon">⚖️</span><b>Рассчитанный КБЖУ</b><p>калории и баланс под твою цель</p></div>
+        <div class="feature reveal"><span class="feature__icon">💪</span><b>Программы под цели</b><p>похудение, баланс, набор массы</p></div>
+        <div class="feature reveal"><span class="feature__icon">🚚</span><b>Доставка по Ташкенту</b><p>свежие блюда прямо к двери</p></div>
+      </div>
+    </section>
+
+    <!-- Как это работает -->
+    <section class="section how" id="how">
+      <div class="container">
+        <h2 class="section__title reveal">Как это работает</h2>
+        <p class="section__sub reveal">От расчёта до доставки — мы берём питание на себя, пока ты занимаешься своими делами</p>
+
+        <div class="how__grid">
+          <div class="step step--left reveal">
+            <div class="step__icon">
+              <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg>
+            </div>
+            <h3>Рассчитай калории</h3>
+            <p>Укажи рост, вес, возраст, активность и цель — калькулятор подскажет норму</p>
+          </div>
+
+          <div class="step step--center reveal">
+            <div class="step__icon">
+              <svg viewBox="0 0 24 24"><path d="M9 11V5a2 2 0 1 1 4 0v5"/><path d="M13 10V9a2 2 0 1 1 4 0v3"/><path d="M17 11a2 2 0 1 1 3 1.7V15a6 6 0 0 1-6 6h-2a6 6 0 0 1-5.2-3L5 14.5a1.8 1.8 0 0 1 3-2L9 14"/></svg>
+            </div>
+            <h3>Выбери программу</h3>
+            <p>Готовое меню под твою цель и калорийность</p>
+            <div class="plate">
+              <div class="plate__food">
+                <span class="f f1"></span><span class="f f2"></span><span class="f f3"></span><span class="f f4"></span><span class="f f5"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="step step--right reveal">
+            <div class="step__icon">
+              <svg viewBox="0 0 24 24"><path d="M3 6h11v10H3z"/><path d="M14 9h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+            </div>
+            <h3>Получай рацион</h3>
+            <p>Свежие блюда в фирменной упаковке — доставка по Ташкенту</p>
+          </div>
+
+          <svg class="how__arrow how__arrow--l" viewBox="0 0 120 120" aria-hidden="true"><path d="M10 110 C 10 50, 50 15, 105 12"/><path d="M92 4 L106 12 L94 22"/></svg>
+          <svg class="how__arrow how__arrow--r" viewBox="0 0 120 120" aria-hidden="true"><path d="M15 12 C 70 15, 110 50, 110 108"/><path d="M100 96 L110 110 L118 96"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Калькулятор -->
+    <section class="section calc" id="calculator">
+      <div class="container">
+        <h2 class="section__title reveal">Калькулятор</h2>
+        <p class="section__sub reveal">Твоя норма питания, рассчитанная под тело и цель — похудеть, набрать массу или держать форму</p>
+
+        <form class="calc__box reveal" id="calcForm" onsubmit="return false">
+          <div class="calc__col">
+            <div class="seg" role="radiogroup" aria-label="Пол">
+              <label><input type="radio" name="sex" value="m" checked><span>♂ Мужчина</span></label>
+              <label><input type="radio" name="sex" value="f"><span>♀ Женщина</span></label>
+            </div>
+            <div class="range">
+              <div class="range__head"><span>Рост, см</span><output id="heightOut">175</output></div>
+              <input type="range" id="height" min="140" max="210" value="175">
+            </div>
+            <div class="range">
+              <div class="range__head"><span>Вес, кг</span><output id="weightOut">75</output></div>
+              <input type="range" id="weight" min="40" max="150" value="75">
+            </div>
+            <div class="range">
+              <div class="range__head"><span>Возраст</span><output id="ageOut">30</output></div>
+              <input type="range" id="age" min="16" max="75" value="30">
+            </div>
+          </div>
+
+          <fieldset class="calc__col">
+            <legend>Уровень активности</legend>
+            <label class="radio"><input type="radio" name="act" value="1.2" checked><span>Сидячий образ жизни</span></label>
+            <label class="radio"><input type="radio" name="act" value="1.375"><span>Лёгкая активность</span></label>
+            <label class="radio"><input type="radio" name="act" value="1.55"><span>Тренировки 3–5 раз в неделю</span></label>
+            <label class="radio"><input type="radio" name="act" value="1.725"><span>Высокая активность</span></label>
+            <label class="radio"><input type="radio" name="act" value="1.9"><span>Очень высокая активность</span></label>
+          </fieldset>
+
+          <fieldset class="calc__col">
+            <legend>Какая у тебя цель?</legend>
+            <label class="radio"><input type="radio" name="goal" value="0" checked><span>Поддерживать вес</span></label>
+            <label class="radio"><input type="radio" name="goal" value="-0.15"><span>Снизить вес</span></label>
+            <label class="radio"><input type="radio" name="goal" value="-0.22"><span>Быстро снизить вес</span></label>
+            <label class="radio"><input type="radio" name="goal" value="0.1"><span>Набрать массу</span></label>
+            <label class="radio"><input type="radio" name="goal" value="0.18"><span>Быстро набрать массу</span></label>
+          </fieldset>
+
+          <div class="calc__result">
+            <span class="calc__result-label">Твоя норма в день</span>
+            <div class="calc__kcal"><b id="kcal">0</b> ккал</div>
+            <div class="macros">
+              <div><span>Белки</span><b id="prot">0 г</b></div>
+              <div><span>Жиры</span><b id="fat">0 г</b></div>
+              <div><span>Углеводы</span><b id="carb">0 г</b></div>
+            </div>
+            <div class="calc__plan">Подходит программа: <b id="plan">—</b></div>
+            <a href="#contacts" class="btn btn--primary btn--block">Подобрать рацион</a>
+          </div>
+        </form>
+        <p class="calc__note">Расчёт по формуле Миффлина — Сан Жеора. Это ориентир, а не медицинская рекомендация.</p>
+      </div>
+    </section>
+
+    <!-- Рацион на день -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <h2 class="section__title reveal">5 контейнеров — полный рацион на день</h2>
+        <p class="section__sub reveal">Каждый день — новое меню. Свежее приготовление в нашем цеху и сборка рационов утром перед доставкой</p>
+
+        <div class="meals">
+          <article class="meal reveal">
+            <div class="meal__box"><span class="mi mi--oat"></span><span class="mi mi--berry"></span><span class="mi mi--nut"></span></div>
+            <span class="meal__tag">Завтрак</span>
+            <h3>Fresh Morning Bowl</h3>
+            <p>Овсянка, ягоды, орехи</p>
+          </article>
+          <article class="meal reveal">
+            <div class="meal__box"><span class="mi mi--fruit"></span><span class="mi mi--yog"></span></div>
+            <span class="meal__tag">Перекус</span>
+            <h3>Фрукты и йогурт</h3>
+            <p>Лёгкий перекус между делами</p>
+          </article>
+          <article class="meal meal--main reveal">
+            <div class="meal__box"><span class="mi mi--chick"></span><span class="mi mi--quinoa"></span><span class="mi mi--greens"></span><span class="mi mi--tom"></span></div>
+            <span class="meal__tag">Обед</span>
+            <h3>Куриная грудка с киноа</h3>
+            <p>С овощами и соусом</p>
+          </article>
+          <article class="meal reveal">
+            <div class="meal__box"><span class="mi mi--choc"></span><span class="mi mi--nut"></span></div>
+            <span class="meal__tag">Полдник</span>
+            <h3>Протеиновый десерт</h3>
+            <p>Без сахара, с орехами</p>
+          </article>
+          <article class="meal reveal">
+            <div class="meal__box"><span class="mi mi--fish"></span><span class="mi mi--greens"></span><span class="mi mi--avo"></span></div>
+            <span class="meal__tag">Ужин</span>
+            <h3>Рыба с овощами</h3>
+            <p>Лёгкий белковый ужин</p>
+          </article>
+        </div>
+
+        <div class="programs">
+          <div class="program reveal">
+            <span class="program__kcal">1200–1500 ккал</span>
+            <h3>Fit</h3>
+            <p>Мягкое снижение веса без чувства голода</p>
+          </div>
+          <div class="program program--accent reveal">
+            <span class="program__kcal">1800–2000 ккал</span>
+            <h3>Balance</h3>
+            <p>Держать форму и энергию каждый день</p>
+          </div>
+          <div class="program reveal">
+            <span class="program__kcal">2500+ ккал</span>
+            <h3>Sport</h3>
+            <p>Для тренировок и набора мышечной массы</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Цитаты-заходы -->
+    <section class="section quotes">
+      <div class="container">
+        <div class="quotes__track">
+          <blockquote class="quote reveal">Все обещают начать правильно питаться после Нового года. <span>А что, если начать до него?</span></blockquote>
+          <blockquote class="quote reveal">До Нового года осталось совсем немного. <span>Достаточно, чтобы сделать первый шаг к своей форме.</span></blockquote>
+          <blockquote class="quote reveal">Новый год — новые привычки. <span>Почему бы не начать раньше?</span></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Акция -->
+    <section class="section promo" id="promo">
+      <div class="container">
+        <div class="promo__box reveal">
+          <div class="promo__decor" aria-hidden="true">
+            <span>❄</span><span>✦</span><span>❄</span><span>✦</span>
+          </div>
+          <div class="promo__content">
+            <span class="pill pill--dark">🎄 Новогоднее предложение</span>
+            <h2 class="promo__title">14 дней питания<br><span>+ 1 день в подарок</span></h2>
+            <p>При предоплате за 14 дней — бонусный день питания от Fresh Box. Начни не с января — начни сейчас.</p>
+            <div class="hero__actions">
+              <a href="#contacts" class="btn btn--dark">Подключиться</a>
+            </div>
+          </div>
+          <div class="promo__days" aria-hidden="true">
+            <div class="days">
+              <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+              <span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span>
+              <span class="days__gift">🎁</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Удобство -->
+    <section class="section easy">
+      <div class="container easy__grid">
+        <div>
+          <h2 class="section__title reveal">Перед Новым годом времени ещё меньше</h2>
+          <p class="section__sub reveal">Подарки, корпоративы, дедлайны. Забудь о закупках, готовке и подсчёте калорий — Fresh Box берёт питание на себя.</p>
+        </div>
+        <ul class="checklist">
+          <li class="reveal"><b>Без закупок</b> — продукты выбираем и покупаем мы</li>
+          <li class="reveal"><b>Без готовки</b> — блюда готовят повара в нашем цеху</li>
+          <li class="reveal"><b>Без подсчётов</b> — КБЖУ уже рассчитан на каждый контейнер</li>
+          <li class="reveal"><b>Без срывов</b> — правильная еда всегда под рукой</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="contacts__box reveal">
+          <h2 class="section__title">Подключайся к Fresh Box</h2>
+          <p class="section__sub">14 дней питания + 1 бонусный день в подарок. Напиши нам — поможем выбрать программу.</p>
+          <div class="contacts__buttons">
+            <a href="https://t.me/" class="btn btn--primary" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" class="ico"><path d="M21.5 4.2 2.9 11.4c-1.3.5-1.2 1.3-.2 1.6l4.8 1.5 1.8 5.6c.2.7.4.9.9.9s.7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.7c.3-1.3-.5-1.9-1.6-1.1z" fill="currentColor"/></svg>
+              Написать в Telegram
+            </a>
+            <a href="https://instagram.com/" class="btn btn--ghost" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" class="ico"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg>
+              Написать в Direct
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo logo--sm" aria-label="Fresh Box">
+        <svg class="logo__icon" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M20 12c0-4.4 3-7.5 7.5-7.5 0 4.4-3 7.5-7.5 7.5z" fill="currentColor"/>
+          <rect x="6" y="14" width="28" height="5" rx="1.5" fill="currentColor"/>
+          <path d="M8 21h24v11a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3z" fill="currentColor"/>
+        </svg>
+        <span class="logo__text">FRESH<br>BOX</span>
+      </a>
+      <p>Fresh Box — свежий взгляд на здоровое питание</p>
+      <p class="footer__muted">Доставка по Ташкенту · © 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
